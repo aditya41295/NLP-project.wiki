@@ -4,26 +4,26 @@ The portion which I used, provided by Kaggle is [here](https://www.kaggle.com/re
 A slight description of the dataset here
 The database has one table, May2015, with the following fields:
 
-created_utc
-ups
-subreddit_id
-link_id
-name
-score_hidden
-author_flair_css_class
-author_flair_text
-subreddit
-id
-removal_reason
-gilded
-downs
-archived
-author
-score
-retrieved_on
-body
-distinguished
-edited
-controversiality
-parent_id
+* created_utc
+* ups
+* subreddit_id
+* link_id
+* name
+* score_hidden
+* author_flair_css_class
+* author_flair_text
+* subreddit
+* id
+* removal_reason
+* gilded
+* downs
+* archived
+* author
+* score
+* retrieved_on
+* body
+* distinguished
+* edited
+* controversiality
+* parent_id
 
