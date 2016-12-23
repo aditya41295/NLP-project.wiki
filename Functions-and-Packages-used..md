@@ -17,7 +17,6 @@ here using which we can select a specific number of comments based upon their up
            db <- src_sqlite('../input/database.sqlite', create = F)
            db_subset <- db %>%
               tbl('May2015')
-            
             db_subset <- db %>% 
                 tbl('May2015') %>% 
                 filter(subreddit == sub)
