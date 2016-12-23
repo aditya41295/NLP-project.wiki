@@ -13,8 +13,8 @@ The integral part of the code is selecting the chunk of the comments, with a que
                  }`
 here using which we can select a specific number of comments based upon their upvotes, and do rest of the analysis.The code used is of course that for taking out the comments in a specific subreddit:
 
+
 `dataframe<- function(subreddit){
-           
            sub<- subreddit
            db <- src_sqlite('../input/database.sqlite', create = F)
            db_subset <- db %>%
