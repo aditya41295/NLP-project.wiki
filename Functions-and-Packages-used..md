@@ -1,6 +1,6 @@
 The integral part of the code is selecting the chunk of the comments, with a query to select an area to work upon for example a specific subreddit or the comments where the upvotes are greater than 1000 etc.the function for this is:
+
 `dataframe<- function(upvotes){
-           
            db <- src_sqlite('database.sqlite', create = F)
            db_subset <- db %>%
              tbl('May2015')
